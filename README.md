@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [abrignoni](https://github.com/abrignoni) project's [iTunes_Backup_Reader](https://github.com/abrignoni/iTunes_Backup_Reader). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # iTunes_Backup_Reader
 Python 3 Script to read iTunes Backups
 
